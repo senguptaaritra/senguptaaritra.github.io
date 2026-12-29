@@ -1,0 +1,6 @@
+latex/*.aux
+latex/*.bbl
+latex/*.blg
+latex/*.log
+latex/*.out
+latex/main.pdf

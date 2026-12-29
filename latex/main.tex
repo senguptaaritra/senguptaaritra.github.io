@@ -1,0 +1,292 @@
+%% start of file `template_en.tex'.
+%% Copyright 2007 Xavier Danaux (xdanaux@gmail.com).
+%
+% This work may be distributed and/or modified under the
+% conditions of the LaTeX Project Public License version 1.3c,
+% available at http://www.latex-project.org/lppl/.
+
+
+\documentclass[10pt,a4paper,roman]{moderncv}
+\moderncvstyle{classic}
+\moderncvcolor{grey}
+\usepackage[utf8]{inputenc}
+\usepackage[scale=0.85]{geometry}
+\setlength{\hintscolumnwidth}{2.6cm}
+\colorlet{firstnamecolor}{black}
+\colorlet{lastnamecolor}{black}
+\renewcommand{\listitemsymbol}{\textcolor{color1}{\scriptsize\raisebox{0.15ex}{\textbullet}}~}
+% personal data
+\name{Aritra\ }{Sengupta}
+\title{Curriculum Vitae}
+\email{aritra1686vit@gmail.com}
+\homepage{senguptaaritra.github.io}
+%\email{\\sengupta.25@buckeyemail.osu.edu}
+%\email{sengupta.25@osu.edu}
+%\extrainfo{PhD candidate at Ohio State University}
+%\extrainfo{\url{http://web.cse.ohio-state.edu/~sengupta}}
+% \photo[80pt]{me.jpg}
+
+%\quote{"I slept and dreamt that life was joy. I awoke and saw that life was service. I acted and behold, service was joy." -- Rabindranath %Tagore}
+
+%\nopagenumbers{}
+
+%-------------------------------------------------------------------------------
+%            content
+%-------------------------------------------------------------------------------
+\renewcommand{\refname}{Selected Publications}
+\begin{document}
+
+\maketitle
+
+% \section{Objective}
+% \cvitem{}{Obtaining an internship position that utilizes my skills and experience in programming languages}
+
+\section{Interests}
+\cvitem{}
+{Program analysis, Neurosymbolic techniques for LLM based developer productivity, Coding agents, RL environments, parallel and distributed systems software, compilers}
+
+\cvitem{}
+{I have a consistent track record of autonomously and collaboratively delivering value, by driving industry-scale software, product features with impact, and research papers and artifacts end to end. Experience in leading projects as an applied science manager working closely with product and engineering.}
+
+\section{Education}
+\cventry{9/2011--5/2017}
+{Doctor of Philosophy (Ph.D.)}
+%\cvitem{}{\texbf{Advisor}: Michael D. Bond.}
+{Department of Computer Sc. and Engg.}
+{The Ohio State University}
+{Columbus, Ohio}
+{}
+\cvitem{}{\textbf{\emph{Major:}} Computer Science and Engg.}
+\cvitem{}{\textbf{\emph{Advisor:}} Prof. Michael D. Bond.}
+\cvitem{}{\textbf{\emph{GPA:}} 3.95/4}
+%\cvitem{}{\textbf{\emph{Date of graduation:}} May 7th, 2017.}
+\cvitem{}{}
+%\cventry{9/2011--5/2015}
+%{Master of Science (MS)}
+%{Department of Computer Science and Engg.}
+%{Ohio State University}
+%{Columbus, Ohio}
+%{}
+%\cvitem{}{\textbf{\emph{Major:}} Computer Science and Engg.}
+%\cvitem{}{\textbf{\emph{Advisor:}} Prof. Michael D. Bond.}
+
+%{(\url{http://www.cse.ohio-state.edu})}
+
+ \cventry{6/2004--6/2008}
+{Bachelor of Technology (B.Tech)}
+{School of Computer Science and Engineering, Vellore Institute of Technology University}
+{Vellore}{India}
+{}
+\cvitem{}{\textbf{\emph{Major:}} Computer Science and Engg.}
+\cvitem{}{\textbf{\emph{GPA:}} 9.29/10}
+%{(\url{http://www.vit.ac.in})}
+%  Publications from a BibTeX file
+\section{Experience}
+\cventry{12/2025--present}
+{Science Manager and Senior Applied Scientist}
+{Kiro, AWS}
+{Santa Clara}{California}{}
+\cvlistitem{Proposed and led KiroBench, the benchmark Kiro uses to develop and improve its agents across harness, models, and their orchestration.}
+\cvlistitem{Founded and led the RL environments program for Kiro, building verifiable environments from scratch to train and evaluate coding agents. Shipped custom models specialized for Kiro.}
+\cvlistitem{Managed and mentored a team of 10+ scientists and engineers, providing technical direction across projects and working closely with engineering and product.}
+
+\cventry{7/2023--11/2025}
+{Science Manager and Tech Lead}
+{AWS Agentic AI}
+{Santa Clara}{California}{}
+\cvlistitem{Led a team of scientists on high-quality, secure code generation for Amazon Q and Kiro, combining ML and program analysis.}
+\cvlistitem{Work spanned training-data curation, LLM preference tuning for code quality and security, model routing, retrieval (RAG), inference optimization, and benchmark creation.}
+
+\cventry{4/2022--6/2023}
+{Senior Applied Scientist}
+{AWS AI}
+{Santa Clara}{California}{}
+\cvlistitem{Designed a modular, scalable program analysis tool that narrows analysis scope while retaining soundness and precision; launched as a high-fidelity analysis in an external AWS service.}
+\cvlistitem{Extended it to hard-to-analyze constructs such as higher-order functions. Led the FSE 2023 paper.}
+
+\cventry{8/2019--4/2022}
+{Applied Scientist}
+{AWS Automated Reasoning Group, then AWS AI}
+{Cupertino/Santa Clara}{California}{}
+\cvlistitem{Designed, built, and productionized a Java program analysis tool that checks every code review at Amazon and powers multiple external AWS services. Led the FSE 2021 paper.}
+\cvlistitem{Built a capability that provides evidence for properties that were checked and found to hold.}
+
+\clearpage
+\cventry{7/2017--8/2019}
+{Senior Research Engineer}
+{Samsung Research America}
+{Mountain View}{California}{}
+\cvlistitem{Built a reliable IoT application runtime, on Azure serverless functions and Cosmos DB, that keeps app state consistent with device state through a simple programming abstraction.}
+\cvlistitem{Led the USENIX ATC 2019 paper (Best Paper Award).}
+
+\cventry{9/2011--5/2017}
+{Graduate Research Associate}
+{Computer Science and Engineering, Ohio State University}
+{Columbus}{Ohio}{}
+\cvitem{}{\textbf{\emph{Mentor:}} Michael D. Bond}
+\cvlistitem{Compiler and runtime techniques (static and dynamic analysis in a JVM) to enforce strong semantics and a practical, always-on memory model for concurrent Java programs. Published at ASPLOS 2015, PPPJ 2015, CGO 2017, OOPSLA 2013, PLDI 2014.}
+
+\cventry{5/2016--8/2016}
+{Summer Research Intern}
+{Microsoft Research}
+{Redmond}{Washington}{}
+\cvitem{}{\textbf{\emph{Mentors:}} Kathryn S. McKinley, Ricardo Bianchini, Sameh Elnikety, Yuxiong He.}
+\cvlistitem{Adaptive scheduling for latency-sensitive servers: detected memory interference among co-scheduled requests using hardware performance counters, and tuned scheduling and parallelism to raise utilization and cut tail latency.}
+
+\nocite{*}
+\bibliographystyle{unsrt-bold}
+\bibliography{publications-short}       % 'publications' is the name of a BibTeX file
+\cvitem{}{\emph{Full publication list:} \href{https://senguptaaritra.github.io/publications.html}{senguptaaritra.github.io/publications.html}}
+
+\section{Blog Posts}
+\cvlistitem{Lingbo Mo, Yanjun Wang, Monidipa Chakraborty, Erben Mo, \textbf{Aritra Sengupta}. \textbf{Finding hidden defects in the benchmarks we use to evaluate Kiro}. \emph{Kiro.dev Blog}, December 2026. \href{https://kiro.dev/blog/hidden-defect-benchmarks/}{Link}}
+\cvlistitem{Jifan Chen, Yanjun Wang, Mac Merritt, \textbf{Aritra Sengupta}, Alok Dhamanaskar, Varun Kumar. \textbf{Benchmarking coding agents on the work developers bring to Kiro}. \emph{Kiro.dev Blog}, November 2026. \href{https://kiro.dev/blog/kirobench/}{Link}}
+
+% \section{Other Publications}
+
+% \cvitem{}{\textbf{Aritra Sengupta}. Efficient Support for Strong Semantics in Transactional and Non-transactional programs. \emph
+% {Appeared in ACM Student Research Competition, OOPSLA 2015. SPLASH Companion, 2015.} \href{http://dl.acm.org/citation.cfm?id=2815372}{Link}}
+
+% \cvitem{}{\textbf{Aritra Sengupta}, Swarnendu Biswas, Minjia Zhang, Michael D. Bond, Milind Kulkarni. Hybrid Static-Dynamic Analysis for Statically Bounded Region Serializability (extended technical report based on ASPLOS 2015 paper). \emph
+% {OSU-CISRC-11/12-TR18, updated January, 2015.} \href{http://web.cse.ohio-state.edu/~sengupta/EnfoRSer-ASPLOS-2015-tech-report.pdf}{Link}}
+
+% \cvitem{}{\textbf{Aritra Sengupta}, Swarnendu Biswas, Minjia Zhang, Michael D. Bond, Milind Kulkarni. EnfoRSer: Hybrid Static--Dynamic Analysis for Region Serializability (\emph{The design includes a serializability enforcement technqiue not present in the above technical report}). \emph
+% {OSU-CISRC-11/12-TR18, updated November, 2013.} \href{http://web.cse.ohio-state.edu/~sengupta/EnfoRSer-tr-RS-ME.pdf}{Link}}
+
+\section{Talks and Invited Events}
+\cvlistitem{Invited participant, \emph{Trustworthy AI for Code Industry Roundtable}, IBM Research, NYC, June 2026 (co-hosted by Columbia University and the National University of Singapore)}
+\cvlistitem{Presented paper at \emph{FSE} 2021 (virtual)}
+\cvlistitem{Presented paper at \emph{USENIX ATC 2019}, Renton}
+\cvlistitem{Talks on PhD thesis at \emph{AWS, Intel, Samsung Research, Mathworks} in 2017.}
+\cvlistitem{Presented paper at \emph{CGO 2017}, Austin}
+\cvlistitem{Presented paper at \emph{ASPLOS 2015}, Istanbul}
+\cvlistitem{Presented paper at \emph{PPPJ 2015}, Florida}
+\cvlistitem{Presented work  at \emph{ACM Student Research Competition, OOPSLA 2015.}}
+\cvlistitem{Presented work at \emph{ACM Student Research Competition, PLDI 2013.}}
+
+%\cventry{5/2015--8/2015}
+%{Summer Research Intern}
+%{Huawei Research}
+%{Santa Clara}{CA, USA}
+%\cvitem{}{\textbf{\emph{Mentors:}} Brice Dobry, Peng Wu}
+%\subsection{}
+%\cvlistitem
+%{Evaluating different runtimes via benchmarking; comparing performance and scalability in order to design concurrency primitives.}
+
+%\cventry{1/2011--7/2011}
+%{Systems Engineer}
+%{Tata Consultancy Services (TCS)}
+%{Kolkata}{India}
+%{Developments in Core Java and Java Struts}
+%\cventry{8/2008--12/2010}
+%\vspace{6em}
+
+
+%\cventry{8/2008--7/2011}
+%{Systems Engineer}
+%{Tata Consultancy Services (TCS)}
+%{}{India}
+%{Migration of code in legacy systems to C/C++, Interfacing C libraries with COBOL. Developments in core %Java.}
+
+\section{Service}
+\cvlistitem{Program committee: ASPLOS 2023, 2024; OOPSLA 2020, 2021; IPDPS 2019; HiPC 2024, 2025.}
+\cvlistitem{External review committee: ASPLOS 2019. Session chair: OOPSLA 2020.}
+\cvlistitem{Shadow program committee: EuroSys 2018, ASPLOS 2018.}
+\cvlistitem{Artifact evaluation committee: PPoPP/CGO 2016, 2017.}
+\cvlistitem{Conference reviewer: CONCUR 2020, PACT 2018. Subreviewer: PLDI 2017, PACT 2017.}
+\cvlistitem{Journal reviewer: IEEE TSE, ACM TACO, IEEE TPDS, LMCS, Concurrency and Computation: Practice and Experience.}
+
+\section{Mentorship}
+\cvlistitem{Summer 2026 research intern---Ethan He, PhD student at UC Davis.}
+\cvlistitem{Summer 2026 research intern---Yi Ge, PhD student at University of Maryland, College Park.}
+\cvlistitem{Summer 2026 research intern---Jiaqi Xue, PhD student at University of Central Florida. First author of AECP (ICLR 2027).}
+\cvlistitem{Summer 2025 research intern---George Ma, PhD student at UC Berkeley. First author of SpecAgent (ACL 2026).}
+\cvlistitem{Summer 2022 research intern at AWS CodeGuru---Siwei Cui, PhD student at Texas A\&M University. Now at AWS.}
+\cvlistitem{Summer 2021, 2020 research intern at AWS CodeGuru---Ali Nowraiz Khan, PhD student at UC Riverside. Now at eBay.}
+\cvlistitem{Summer 2018 research intern at Samsung Research---Cesar S. Stuardo, PhD student at UChicago. Now at ByteDance.}
+
+
+\section{Honors and Awards}
+\cvitem{7/2019}
+{Awarded the Best Paper Award for Transactuation at USENIX ATC 2019.}
+\cvitem{2/2017}
+{Awarded a NSF travel grant for presenting at CGO 2017 in Austin, USA} 
+\cvitem{3/2015}
+{Awarded NSF travel grant for presenting at ASPLOS 2015 in Istanbul, Turkey.}
+\cvitem{2011-2012}
+{Awarded the prestigious 'University Fellowship', graduate student fellowship, Ohio State University.}
+%\cvitem{4/2010}
+%{Secured “Star of the Month” award via \emph{TCS Gems} as recognition of contribution to strategy,
+%design, and implementation of a language migration project, undertaken by Tata
+%Consultancy Services, India.}
+%\cvitem{11/2008}{Secured “Initial Learning Program Top Performer” award in the first phase of
+%training at Tata Consultancy Services, India.}
+\cvitem{2006-2008}{Awarded merit certificate and scholarship  in three consecutive years  2006, 2007, 2008 for  academic 
+performance at Vellore Institute of Technology University, Vellore, India.}
+\cvitem{2004}{Awarded  merit  certificate for academic performance in  Physics,  Chemistry  and
+Mathematics in Indian School Certificate Examination.}
+%\\\\
+\section{Technical skills}
+\cvlistitem{Java, Python, Bash, Git}
+\cvlistitem{LLMs for developer productivity}
+\cvlistitem{AI agents, Coding agents, RL environments, Neurosymbolic techniques}
+\cvlistitem{Program analysis, Compilers, Concurrency, and Distributed systems}
+
+
+
+
+%\subsection{}
+% \cvitem{}{\textbf{\emph{Design and Implemenetation:}}} 
+% {Design and implementation of large concurrent systems on single node and on distributed platforms. Strong expertise in transactional system design.}
+% \cvitem{}{\textbf{\emph{Program Analysis:}}} 
+% {Twelve years of experience in developing program analysis on compilers and IRs. Six years of experience in designing and developing efficient industry-scale program analysis techniques for Java. Experience in using program analysis for machine learning training, adding guardrails, and evaluation}
+% \cvitem{}{\textbf{\emph{Security Tools:}}}
+% {Four years of experience in building security focused program analysis tools that scan millions of lines of code at industry scale.}
+% \cvitem{}{\textbf{\emph{Concurrent systems, compilers, JVM, and runtime:}}} 
+% {Nearly six years of experience as graduate student in designing and developing efficient runtime mechanisms for concurrency in a managed runtime (JVM- Jikes RVM) including but not limited to static and dynamic analysis, programming models, memory models, software and hardware transactional memory, code generation, compiler transformations, efficient synchronization schemes, performance engineering in the runtime etc.}
+% \cvitem{}{\textbf{\emph{Languages and scripting:}}}
+% \cvitem{}{}
+% \cvlistitem{Java, C/C++, Python}
+% \cvlistitem{Asynchronous programming using Node.js---Javascript.}
+% \cvitem{}{\textbf{\emph{Distributed Cloud Services:}}}
+% \cvlistitem{Serverless functions, e.g. Microsoft Azure functions.}
+% \cvlistitem{Document DB, e.g. Azure Cosmos DB.}
+% \cvitem{}{\textbf{\emph{Parallel programming and code analysis frameworks, libraries, runtime:}}}
+% \cvlistitem{OpenMP parallel programming model.}
+% \cvlistitem{ROSE compiler framework, Soot: a Java optimization framework.}
+% \cvlistitem{Hardware transactional memory: Intel TSX.}
+% \cvlistitem{Concurrency libraries: Intel TBB.}
+% \cvitem{}{\textbf{\emph{Benchmarks:}}}
+% \cvlistitem{DaCapo, Java Grande, STAMP, and many more. Skilled in systematically building benchmarks.}
+% \cvitem{}{\textbf{\emph{Machine learning:}}}
+% \cvlistitem{Basic knowledge of logistic regression, neural networks, and deep learning.}
+% \cvitem{}{\textbf{\emph{Tools:}}}
+% \cvlistitem{Linux perf, Xperf, Intel PCM, PAPI, Chord, Async-profiler}
+
+\section{Patents}
+\cvitem{}{\emph{Granted and filed patents:} \href{https://senguptaaritra.github.io/\#patents}{senguptaaritra.github.io/\#patents}}
+
+% \section{Selected Projects}
+% \cvlistitem{\emph{Rapid: Checking API Usage for the Cloud in the Cloud:}}
+% This work is an industrial-strength program analysis tool developed at AWS that aims to help developers by providing automatic, fast and actionable feedback about correct usage of cloud-service APIs. Rapid’s design is based on the insight that cloud service APIs are structured around short-lived request and response objects whose usage patterns can be specified as value-dependent type-state automata and be verified by combining local type-state with global value-flow analyses. The analysis is able to quickly and precisely report a wide variety of useful API misuse violations in large, industrial-strength code bases and is integrated with Amazon's code-review system. \href{https://www.youtube.com/watch?v=HjPpluaTkYs}{\textbf{Link to Talk}}
+
+% \cvlistitem{\emph{Building Reliable Smart-home Applications with Transactuation:}}
+% Building Smart-home applications is hard with the inherent inconsisteny between operations on devices and application states due to temporary failures such as message loss. This work
+% proivdes a programming abstraction to program Smart-home apps such that the system automatically detects inconsistencies between operations on devices and on app states. The systems
+% corrects itself or notifies the user to mitigate the problem. The system is built with serverless functions running on a distributed key-value store. \href{https://www.youtube.com/watch?v=yVE3nSSMqoU}{\textbf{Link to Talk}}
+
+% \cvlistitem{\emph{Hybrid Static-Dynamic Analysis to Enforce Strong Program Semantics:}}
+% This work introduces a novel memory consistency model and demonstartes its ability to eliminate several memory consistency and concurrency bugs at low overheads. The runtime system enforces serializability of compiler demarcated regions of code using runtime perturbation and strong compiler transformations. The atomic regions ensure sequential consistency and tolerates several violations of atomicity leading to a strong memory model. The regions are statically and dynamically bounded to generate efficient code that enforces region serializability at run-time.
+% \href{https://sourceforge.net/p/jikesrvm/research-archive/48}{\textbf{Link to code}}
+
+% \cvlistitem{\emph{Hybrid Synchronization to Enforce a Strong Memory Model for Java:}}
+% Enforcing serializability of compiler demarcated regions provides sequential consistency and atomicity of bounded regions. However, to enforce
+% such semantics in software, instrumentation with dynamic locks is required at every memory access leading to high instrumentation overhead. This work provides an alternative synchronization mechanism that uses a single static lock. A static lock is favorable for low-conflicting code regions and a dynamic lock is favorable for precise conflict detection. A run-time profiling technique and a cost-benefit model effectively selects the right synchronization for a region. This hybridized instrumentation scheme enforces strong semantics at low overhead.
+% \href{https://sourceforge.net/p/jikesrvm/research-archive/50}{\textbf{Link to code}}
+
+% \cvlistitem{\emph{Efficient Dynamically Bounded Region Serializability with Hardware Transactions:}}
+% Statically bounded region serializability (SBRS) is a strong memory model but incurs an overhead of 25-35\% when implemented in software. This work uses commodity hardware transactional memory (HTM) to enforce SBRS. However, counter-intuitively we find that HTM incurs an overhead of 180\%, several times more than software. The start-up and tear-down cost of HTM transactions is the root of the overhead. This work introduces a novel control-theoretic approach to amortize per-transaction cost by merging several regions into a single transaction; and demonstrates its efficiency in overhead over prior work.\href{https://sourceforge.net/p/jikesrvm/research-archive/56}{\textbf{Link to code}}
+
+
+\end{document}
+
